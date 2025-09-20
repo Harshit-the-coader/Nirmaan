@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Nirmaan</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_statics_fragment">Statics Fragment</string>
+    <string name="hello_home_fragment">Home Fragment</string>
+    <string name="hello_profile_fragment">Profile Fragment</string>
+
+</resources>
